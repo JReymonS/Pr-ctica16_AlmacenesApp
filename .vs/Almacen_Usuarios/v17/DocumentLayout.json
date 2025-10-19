@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Semestre 5\\ADMON. DB\\C#\\Almacen_Usuarios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB6661C4-2D3E-47BB-BECB-F66AFBECA33D}|Almacen_Usuarios\\Almacen_Usuarios.csproj|d:\\semestre 5\\admon. db\\c#\\almacen_usuarios\\almacen_usuarios\\menu_principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB6661C4-2D3E-47BB-BECB-F66AFBECA33D}|Almacen_Usuarios\\Almacen_Usuarios.csproj|solutionrelative:almacen_usuarios\\menu_principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu_Principal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Semestre 5\\ADMON. DB\\C#\\Almacen_Usuarios\\Almacen_Usuarios\\Menu_Principal.cs",
+              "RelativeDocumentMoniker": "Almacen_Usuarios\\Menu_Principal.cs",
+              "ToolTip": "D:\\Semestre 5\\ADMON. DB\\C#\\Almacen_Usuarios\\Almacen_Usuarios\\Menu_Principal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Almacen_Usuarios\\Menu_Principal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T00:31:25.849Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
